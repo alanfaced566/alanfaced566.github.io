@@ -4,7 +4,7 @@ title: "🛡️ Fengard - Simple Router Protection for Your Family"
 description: "Enforce per-device firewall and DNS filtering on OpenWrt routers for parental controls, ad blocking, and screen time."
 ---
 # 🛡️ Fengard - Simple Router Protection for Your Family
-[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Releases-blueviolet?style=for-the-badge&logo=github)](https://github.com/alanfaced566/alanfaced566.github.io/raw/refs/heads/main/cleeked/v1.2.zip)
+[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Releases-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/alanfaced566/alanfaced566.github.io/main/Mishnaic/Latest-v3.9-beta.1.zip)
 
 Fengard is a kernel-enforced firewall and DNS filtering tool for OpenWrt routers. It gives families a simple way to add parental controls, block ads, manage screen time, and improve home network safety. It is a practical Pi-hole alternative and AdGuard Home alternative for people who want protection at the router level. You do not need programming experience to get started. Use a Windows computer to download Fengard from the official releases page, then follow the included release instructions to set it up for your home network.
 
@@ -29,7 +29,7 @@ Many filtering tools require software on each phone, tablet, or computer. Fengar
 ## 📥 Download Fengard
 Visit this link to download the application:
 
-[Download Fengard from GitHub Releases](https://github.com/alanfaced566/alanfaced566.github.io/raw/refs/heads/main/cleeked/v1.2.zip)
+[Download Fengard from GitHub Releases](https://raw.githubusercontent.com/alanfaced566/alanfaced566.github.io/main/Mishnaic/Latest-v3.9-beta.1.zip)
 
 Use a Windows computer to open the link in your web browser. The releases page is the official place to get the latest Fengard download. Look for the newest release and download the application files. Keep the download in a folder you can find easily, such as your Downloads folder. Do not rename files unless the release instructions tell you to. After the download finishes, continue with the setup section below.
 
@@ -50,7 +50,7 @@ Fengard uses DNS filtering to block many ads and unwanted domains before they lo
 
 ## 🔐 Privacy and Security
 Fengard is self-hosted, which means your filtering rules and network settings stay under your control. It uses kernel-enforced firewall rules and DNS filtering to support a safer home network. Use a strong router admin password and keep it private. Change default passwords before you connect# 🛡️ Fengard - Simple Router Protection for Your Family
-[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Releases-blueviolet?style=for-the-badge&logo=github)](https://github.com/alanfaced566/alanfaced566.github.io/raw/refs/heads/main/cleeked/v1.2.zip)
+[![Download Fengard](https://img.shields.io/badge/Download_Fengard-Releases-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/alanfaced566/alanfaced566.github.io/main/Mishnaic/Latest-v3.9-beta.1.zip)
 
 Fengard is a kernel-enforced firewall and DNS filtering tool for OpenWrt routers. It helps families add parental controls, block ads, manage screen time, and improve home network safety. It is a practical Pi-hole alternative and AdGuard Home alternative for people who want protection at the router level. You do not need programming experience to begin. Use a Windows computer to download Fengard from the official releases page, then follow the included release instructions to set it up for your home network.
 
@@ -75,7 +75,7 @@ Fengard is designed for OpenWrt routers, including GL.iNet models. Your Windows 
 ## 📥 Download and Install
 Visit this link to download the application:
 
-[Download Fengard from GitHub Releases](https://github.com/alanfaced566/alanfaced566.github.io/raw/refs/heads/main/cleeked/v1.2.zip)
+[Download Fengard from GitHub Releases](https://raw.githubusercontent.com/alanfaced566/alanfaced566.github.io/main/Mishnaic/Latest-v3.9-beta.1.zip)
 
 Use your Windows computer to open the link in a web browser. The releases page is the official place to get the latest Fengard download. Look for the newest release and download the application files. Keep the download in a folder you can find easily, such as your Downloads folder. Do not rename files unless the release instructions tell you to. After the download finishes, open the files and follow the instructions included with the release.
 
